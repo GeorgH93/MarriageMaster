@@ -11,7 +11,7 @@
 	</mirrors>
 	<servers>
 		<server>
-			<id>github</id>
+			<id>pcgf-public</id>
 			<username>${env.GITHUB_ACTOR}</username>
 			<password>${env.GITHUB_TOKEN}</password>
 		</server>
