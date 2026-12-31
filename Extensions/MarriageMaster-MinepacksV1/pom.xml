@@ -31,7 +31,7 @@
 		<dependency>
 			<groupId>at.pcgamingfreaks</groupId>
 			<artifactId>PluginLib</artifactId>
-			<version>1.0.15</version>
+			<version>${pcgfPluginLibVersion}</version>
 			<scope>provided</scope>
 		</dependency>
 		<!-- Minepacks -->
