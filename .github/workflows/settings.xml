@@ -11,9 +11,14 @@
 	</mirrors>
 	<servers>
 		<server>
-			<id>pcgf-public</id>
+			<id>github</id>
 			<username>${env.GITHUB_ACTOR}</username>
 			<password>${env.GITHUB_TOKEN}</password>
+		</server>
+		<server>
+			<id>pcgf-public</id>
+			<username>github</username>
+			<password>${env.MAVEN_MIRROR_PASSWORD}</password>
 		</server>
 	</servers>
 </settings>
