@@ -22,6 +22,10 @@ jobs:
           distribution: temurin
           java-version: 21
 
+      - name: Enable preemptive auth (mirror password present)
+        if: env.MAVEN_MIRROR_PASSWORD != ''
+        run: |
+          echo "MAVEN_ARGS=-Daether.connector.http.preemptiveAuth.pcgf-public=true" >> "$GITHUB_ENV"
       - name: Setup workspace
         run: mkdir artifacts
 
